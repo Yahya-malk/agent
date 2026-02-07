@@ -1,9 +1,0 @@
-.gitignore
-.env
-memory/
-test
-rag/__pycache__
-rag/rag1.txt
-tool/__pycache__
-
-
