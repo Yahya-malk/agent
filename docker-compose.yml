@@ -1,0 +1,31 @@
+services :
+  chat :
+    build : .
+    volumes: 
+      - ./scripts/rag:/app/rag
+
+      - ./scripts/tool:/app/tool
+    environment:
+      - key=${api_key}
+    stdin_open: true
+    tty: true
+  shell:
+    build: .
+    volumes:
+#      - ./scripts/chat.py:/app/chat.py      # Mount only specific files
+#      - ./scripts/rag:/app/rag   
+
+      - ./scripts/rag:/app/rag
+
+      - ./scripts/tool:/app/tool
+#      - ./scripts/poetry.lock:/app/poetry.lock
+
+#      - ./scripts/pyproject.toml:/app/pyproject.toml
+
+#      - ./scripts/tool/tools.py:/app/tool/tools.py
+
+    environment:
+      - key=${api_key}
+    command: ['bash']
+    stdin_open: true
+    tty: true

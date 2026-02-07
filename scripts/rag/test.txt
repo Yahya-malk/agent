@@ -1,0 +1,253 @@
+
+**Lemmatizer:** Converts words to their dictionary base form using grammar rules (running→run, better→good).
+
+**Most Used Functions:**
+
+- **`word_tokenize()`:** Splits text into individual words and punctuation marks.
+- **`sent_tokenize()`:** Splits text into separate sentences.
+- **`stopwords.words()`:** Returns list of common words to filter out (the, and, is, etc).
+- **`pos_tag()`:** Tags words with parts of speech (noun, verb, adjective, etc).
+- **`FreqDist()`:** Counts word frequency in text.
+- **`bigrams()/trigrams()`:** Creates word pairs/triplets for context analysis.
+- **`SentimentIntensityAnalyzer()`:** Scores text sentiment (positive/negative/neutral).
+
+**Most Useful for RAG:** `sent_tokenize()` for chunking and `word_tokenize()` for preprocessing text before embedding.
+
+agent) what would be the use of the rest ?                         1979(0.99%)
+**NLTK Functions - Real World Uses:**
+
+**Stemmer/Lemmatizer:** Search engines (query "running shoes" matches "run shoes"), document clustering, reducing vocabulary size for ML models.
+
+
+**Lemmatizer:** Converts words to their dictionary base form using grammar rules (running→run, better→good).
+
+**Most Used Functions:**
+
+- **`word_tokenize()`:** Splits text into individual words and punctuation marks.
+- **`sent_tokenize()`:** Splits text into separate sentences.
+- **`stopwords.words()`:** Returns list of common words to filter out (the, and, is, etc).
+- **`pos_tag()`:** Tags words with parts of speech (noun, verb, adjective, etc).
+- **`FreqDist()`:** Counts word frequency in text.
+- **`bigrams()/trigrams()`:** Creates word pairs/triplets for context analysis.
+- **`SentimentIntensityAnalyzer()`:** Scores text sentiment (positive/negative/neutral).
+
+**Most Useful for RAG:** `sent_tokenize()` for chunking and `word_tokenize()` for preprocessing text before embedding.
+
+agent) what would be the use of the rest ?                         1979(0.99%)
+**NLTK Functions - Real World Uses:**
+
+**Stemmer/Lemmatizer:** Search engines (query "running shoes" matches "run shoes"), document clustering, reducing vocabulary size for ML models.
+
+
+**Lemmatizer:** Converts words to their dictionary base form using grammar rules (running→run, better→good).
+
+**Most Used Functions:**
+
+- **`word_tokenize()`:** Splits text into individual words and punctuation marks.
+- **`sent_tokenize()`:** Splits text into separate sentences.
+- **`stopwords.words()`:** Returns list of common words to filter out (the, and, is, etc).
+- **`pos_tag()`:** Tags words with parts of speech (noun, verb, adjective, etc).
+- **`FreqDist()`:** Counts word frequency in text.
+- **`bigrams()/trigrams()`:** Creates word pairs/triplets for context analysis.
+- **`SentimentIntensityAnalyzer()`:** Scores text sentiment (positive/negative/neutral).
+
+**Most Useful for RAG:** `sent_tokenize()` for chunking and `word_tokenize()` for preprocessing text before embedding.
+
+agent) what would be the use of the rest ?                         1979(0.99%)
+**NLTK Functions - Real World Uses:**
+
+**Stemmer/Lemmatizer:** Search engines (query "running shoes" matches "run shoes"), document clustering, reducing vocabulary size for ML models.
+
+
+**Lemmatizer:** Converts words to their dictionary base form using grammar rules (running→run, better→good).
+
+**Most Used Functions:**
+
+- **`word_tokenize()`:** Splits text into individual words and punctuation marks.
+- **`sent_tokenize()`:** Splits text into separate sentences.
+- **`stopwords.words()`:** Returns list of common words to filter out (the, and, is, etc).
+- **`pos_tag()`:** Tags words with parts of speech (noun, verb, adjective, etc).
+- **`FreqDist()`:** Counts word frequency in text.
+- **`bigrams()/trigrams()`:** Creates word pairs/triplets for context analysis.
+- **`SentimentIntensityAnalyzer()`:** Scores text sentiment (positive/negative/neutral).
+
+**Most Useful for RAG:** `sent_tokenize()` for chunking and `word_tokenize()` for preprocessing text before embedding.
+
+agent) what would be the use of the rest ?                         1979(0.99%)
+**NLTK Functions - Real World Uses:**
+
+**Stemmer/Lemmatizer:** Search engines (query "running shoes" matches "run shoes"), document clustering, reducing vocabulary size for ML models.
+
+
+**Lemmatizer:** Converts words to their dictionary base form using grammar rules (running→run, better→good).
+
+**Most Used Functions:**
+
+- **`word_tokenize()`:** Splits text into individual words and punctuation marks.
+- **`sent_tokenize()`:** Splits text into separate sentences.
+- **`stopwords.words()`:** Returns list of common words to filter out (the, and, is, etc).
+- **`pos_tag()`:** Tags words with parts of speech (noun, verb, adjective, etc).
+- **`FreqDist()`:** Counts word frequency in text.
+- **`bigrams()/trigrams()`:** Creates word pairs/triplets for context analysis.
+- **`SentimentIntensityAnalyzer()`:** Scores text sentiment (positive/negative/neutral).
+
+**Most Useful for RAG:** `sent_tokenize()` for chunking and `word_tokenize()` for preprocessing text before embedding.
+
+agent) what would be the use of the rest ?                         1979(0.99%)
+**NLTK Functions - Real World Uses:**
+
+**Stemmer/Lemmatizer:** Search engines (query "running shoes" matches "run shoes"), document clustering, reducing vocabulary size for ML models.
+
+
+**Lemmatizer:** Converts words to their dictionary base form using grammar rules (running→run, better→good).
+
+**Most Used Functions:**
+
+- **`word_tokenize()`:** Splits text into individual words and punctuation marks.
+- **`sent_tokenize()`:** Splits text into separate sentences.
+- **`stopwords.words()`:** Returns list of common words to filter out (the, and, is, etc).
+- **`pos_tag()`:** Tags words with parts of speech (noun, verb, adjective, etc).
+- **`FreqDist()`:** Counts word frequency in text.
+- **`bigrams()/trigrams()`:** Creates word pairs/triplets for context analysis.
+- **`SentimentIntensityAnalyzer()`:** Scores text sentiment (positive/negative/neutral).
+
+**Most Useful for RAG:** `sent_tokenize()` for chunking and `word_tokenize()` for preprocessing text before embedding.
+
+agent) what would be the use of the rest ?                         1979(0.99%)
+**NLTK Functions - Real World Uses:**
+
+**Stemmer/Lemmatizer:** Search engines (query "running shoes" matches "run shoes"), document clustering, reducing vocabulary size for ML models.
+
+
+**Lemmatizer:** Converts words to their dictionary base form using grammar rules (running→run, better→good).
+
+**Most Used Functions:**
+
+- **`word_tokenize()`:** Splits text into individual words and punctuation marks.
+- **`sent_tokenize()`:** Splits text into separate sentences.
+- **`stopwords.words()`:** Returns list of common words to filter out (the, and, is, etc).
+- **`pos_tag()`:** Tags words with parts of speech (noun, verb, adjective, etc).
+- **`FreqDist()`:** Counts word frequency in text.
+- **`bigrams()/trigrams()`:** Creates word pairs/triplets for context analysis.
+- **`SentimentIntensityAnalyzer()`:** Scores text sentiment (positive/negative/neutral).
+
+**Most Useful for RAG:** `sent_tokenize()` for chunking and `word_tokenize()` for preprocessing text before embedding.
+
+agent) what would be the use of the rest ?                         1979(0.99%)
+**NLTK Functions - Real World Uses:**
+
+**Stemmer/Lemmatizer:** Search engines (query "running shoes" matches "run shoes"), document clustering, reducing vocabulary size for ML models.
+
+
+**Lemmatizer:** Converts words to their dictionary base form using grammar rules (running→run, better→good).
+
+**Most Used Functions:**
+
+- **`word_tokenize()`:** Splits text into individual words and punctuation marks.
+- **`sent_tokenize()`:** Splits text into separate sentences.
+- **`stopwords.words()`:** Returns list of common words to filter out (the, and, is, etc).
+- **`pos_tag()`:** Tags words with parts of speech (noun, verb, adjective, etc).
+- **`FreqDist()`:** Counts word frequency in text.
+- **`bigrams()/trigrams()`:** Creates word pairs/triplets for context analysis.
+- **`SentimentIntensityAnalyzer()`:** Scores text sentiment (positive/negative/neutral).
+
+**Most Useful for RAG:** `sent_tokenize()` for chunking and `word_tokenize()` for preprocessing text before embedding.
+
+agent) what would be the use of the rest ?                         1979(0.99%)
+**NLTK Functions - Real World Uses:**
+
+**Stemmer/Lemmatizer:** Search engines (query "running shoes" matches "run shoes"), document clustering, reducing vocabulary size for ML models.
+
+
+**Lemmatizer:** Converts words to their dictionary base form using grammar rules (running→run, better→good).
+
+**Most Used Functions:**
+
+- **`word_tokenize()`:** Splits text into individual words and punctuation marks.
+- **`sent_tokenize()`:** Splits text into separate sentences.
+- **`stopwords.words()`:** Returns list of common words to filter out (the, and, is, etc).
+- **`pos_tag()`:** Tags words with parts of speech (noun, verb, adjective, etc).
+- **`FreqDist()`:** Counts word frequency in text.
+- **`bigrams()/trigrams()`:** Creates word pairs/triplets for context analysis.
+- **`SentimentIntensityAnalyzer()`:** Scores text sentiment (positive/negative/neutral).
+
+**Most Useful for RAG:** `sent_tokenize()` for chunking and `word_tokenize()` for preprocessing text before embedding.
+
+agent) what would be the use of the rest ?                         1979(0.99%)
+**NLTK Functions - Real World Uses:**
+
+**Stemmer/Lemmatizer:** Search engines (query "running shoes" matches "run shoes"), document clustering, reducing vocabulary size for ML models.
+
+
+**Lemmatizer:** Converts words to their dictionary base form using grammar rules (running→run, better→good).
+
+**Most Used Functions:**
+
+- **`word_tokenize()`:** Splits text into individual words and punctuation marks.
+- **`sent_tokenize()`:** Splits text into separate sentences.
+- **`stopwords.words()`:** Returns list of common words to filter out (the, and, is, etc).
+- **`pos_tag()`:** Tags words with parts of speech (noun, verb, adjective, etc).
+- **`FreqDist()`:** Counts word frequency in text.
+- **`bigrams()/trigrams()`:** Creates word pairs/triplets for context analysis.
+- **`SentimentIntensityAnalyzer()`:** Scores text sentiment (positive/negative/neutral).
+
+**Most Useful for RAG:** `sent_tokenize()` for chunking and `word_tokenize()` for preprocessing text before embedding.
+
+agent) what would be the use of the rest ?                         1979(0.99%)
+**NLTK Functions - Real World Uses:**
+
+**Stemmer/Lemmatizer:** Search engines (query "running shoes" matches "run shoes"), document clustering, reducing vocabulary size for ML models.
+
+
+**Lemmatizer:** Converts words to their dictionary base form using grammar rules (running→run, better→good).
+
+**Most Used Functions:**
+
+- **`word_tokenize()`:** Splits text into individual words and punctuation marks.
+- **`sent_tokenize()`:** Splits text into separate sentences.
+- **`stopwords.words()`:** Returns list of common words to filter out (the, and, is, etc).
+- **`pos_tag()`:** Tags words with parts of speech (noun, verb, adjective, etc).
+- **`FreqDist()`:** Counts word frequency in text.
+- **`bigrams()/trigrams()`:** Creates word pairs/triplets for context analysis.
+- **`SentimentIntensityAnalyzer()`:** Scores text sentiment (positive/negative/neutral).
+
+**Most Useful for RAG:** `sent_tokenize()` for chunking and `word_tokenize()` for preprocessing text before embedding.
+
+agent) what would be the use of the rest ?                         1979(0.99%)
+**NLTK Functions - Real World Uses:**
+
+**Stemmer/Lemmatizer:** Search engines (query "running shoes" matches "run shoes"), document clustering, reducing vocabulary size for ML models.
+
+
+**Lemmatizer:** Converts words to their dictionary base form using grammar rules (running→run, better→good).
+
+**Most Used Functions:**
+
+- **`word_tokenize()`:** Splits text into individual words and punctuation marks.
+- **`sent_tokenize()`:** Splits text into separate sentences.
+- **`stopwords.words()`:** Returns list of common words to filter out (the, and, is, etc).
+- **`pos_tag()`:** Tags words with parts of speech (noun, verb, adjective, etc).
+- **`FreqDist()`:** Counts word frequency in text.
+- **`bigrams()/trigrams()`:** Creates word pairs/triplets for context analysis.
+- **`SentimentIntensityAnalyzer()`:** Scores text sentiment (positive/negative/neutral).
+
+**Most Useful for RAG:** `sent_tokenize()` for chunking and `word_tokenize()` for preprocessing text before embedding.
+
+agent) what would be the use of the rest ?                         1979(0.99%)
+**NLTK Functions - Real World Uses:**
+
+**Stemmer/Lemmatizer:** Search engines (query "running shoes" matches "run shoes"), document clustering, reducing vocabulary size for ML models.
+
+**Lemmatizer:** Converts words to their dictionary base form using grammar rules (running→run, better→good).
+
+**Most Used Functions:**
+
+- **`word_tokenize()`:** Splits text into individual words and punctuation marks.
+- **`sent_tokenize()`:** Splits text into separate sentences.
+- **`stopwords.words()`:** Returns list of common words to filter out (the, and, is, etc).
+- **`pos_tag()`:** Tags words with parts of speech (noun, verb, adjective, etc).
+- **`FreqDist()`:** Counts word frequency in text.
+- **`bigrams()/trigrams()`:** Creates word pairs/triplets for context analysis.
+- **`SentimentIntensityAnalyzer()`:** Scores text sentiment (positive/negative/neutral).
+
+**Most Useful for RAG:** `sent_tokenize()` for chunking and `word_tokenize()` for preprocessing text before embedding.
